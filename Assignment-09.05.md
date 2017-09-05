@@ -11,4 +11,4 @@ Email me the following (cam27@nyu.edu):
 Download Processing from [processing.org](https://processing.org/download/)
 
 Read "What is Code" and Chapter 1 of "Code", both available here:
-[http://learning.caitlinmorris.net/creativecoding/](http://learning.caitlinmorris.net/creativecoding/)
+[http://learning.caitlinmorris.net/creativecoding17/](http://learning.caitlinmorris.net/creativecoding17/)
