@@ -1,5 +1,7 @@
 Complete the adaptation of your window-dividing interaction sketch in p5.js. Post your code on Github.
 
+Slides from class are available [here](http://learning.caitlinmorris.net/creativecoding17/9.19_Slides.pdf).
+
 Read "Hello Shape" from Generative Design, available [here](http://learning.caitlinmorris.net/creativecoding17/HelloShape.pdf)
 (Warning: it's fairly hi-res to preserve some image detail)
 
