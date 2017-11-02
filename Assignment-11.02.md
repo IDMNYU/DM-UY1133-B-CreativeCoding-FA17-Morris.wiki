@@ -10,6 +10,6 @@ Projects should be posted (with process description) on your blogs, and your cod
 
 Code from OOP classes is available here:
 
-[Intro to OOP](ftp://caitlinmorris@caitlinmorris.net/learning.caitlinmorris.net/creativecoding17/10.31_Slides.pdf)
+[Intro to OOP](http://learning.caitlinmorris.net/creativecoding17/10.31_Slides.pdf)
 
-[OOP and Arrays](ftp://caitlinmorris@caitlinmorris.net/learning.caitlinmorris.net/creativecoding17/11.2_Slides.pdf)
+[OOP and Arrays](http://learning.caitlinmorris.net/creativecoding17/11.2_Slides.pdf)
