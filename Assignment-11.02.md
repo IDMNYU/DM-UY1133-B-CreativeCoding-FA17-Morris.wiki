@@ -9,5 +9,7 @@ Be attentive to the graphic interface of the sequencer.
 Projects should be posted (with process description) on your blogs, and your code on Github, emailed to me by 8AM on Tuesday 11/7.
 
 Code from OOP classes is available here:
+
 [Intro to OOP](ftp://caitlinmorris@caitlinmorris.net/learning.caitlinmorris.net/creativecoding17/10.31_Slides.pdf)
+
 [OOP and Arrays](ftp://caitlinmorris@caitlinmorris.net/learning.caitlinmorris.net/creativecoding17/11.2_Slides.pdf)
