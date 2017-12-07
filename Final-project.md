@@ -26,3 +26,13 @@ Proposals should include the following:
 - A **calendar** of scheduled progress with check-in points at 11.28 and 11.30. What will you have completed by these dates? What is your timeline for finding materials or resources if necessary?
 
 Format this proposal as a PDF and email to me by the deadline above. Post your description, concept sketches, and references to your blog.
+
+### FINAL SUBMITTAL:
+Final project submittals are due via email by 5PM on December 15. Your project submittal should be formatted in a blog post with the following:
+
+- Synopsis of the original concept and references
+- Description of the working process, including at least the following: What changed in your concept, and why? What challenges came up? What new techniques or skills did you use?
+- Images / media documentation of the finished project
+- Link to the final, working code on Github and/or OpenProcessing
+
+Final projects including media that cannot be uploaded to Github or OpenProcessing should be hosted on your NYU site or sent to me as a complete package directly.
